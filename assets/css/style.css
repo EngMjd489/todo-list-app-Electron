@@ -1,0 +1,220 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-size: 16px;
+  font-family: 'Noto Naskh Arabic', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+ul {
+  padding-left: 0;
+  padding-right: 0;
+  margin-top: 0;
+  list-style: none;
+}
+
+button {
+  outline: none;
+  cursor: pointer;
+  font-family: "Noto Naskh Arabic", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "Noto Naskh Arabic";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/NotoNaskhArabic-Regular.woff2");
+}
+@font-face {
+  font-family: "Noto Kufi Arabic";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/NotoKufiArabic-Regular.woff2");
+}
+@font-face {
+  font-family: "Noto Kufi Arabic Bold";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/NotoKufiArabic-Bold.woff2");
+}
+.main-container {
+  width: 100%;
+  position: relative;
+  direction: rtl;
+  padding: 15px;
+}
+.main-container .main-container__nav {
+  background-color: #454561;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.main-container .main-container__nav h1 {
+  color: white;
+  margin: 0;
+  font-size: 22px;
+  font-family: "Noto Kufi Arabic", sans-serif;
+}
+.main-container::after {
+  content: "";
+  clear: both;
+  display: block;
+}
+
+.todo {
+  position: relative;
+  float: right;
+  margin-top: 30px;
+}
+.todo > div > div {
+  box-shadow: 0px 2px 4px #d4d4d4;
+}
+.todo > div > div h2 {
+  margin: 0;
+  padding: 10px;
+  font-size: 20px;
+  width: 100%;
+  text-align: center;
+  background-color: #EFEFEF;
+  color: #000000;
+  font-family: "Noto Kufi Arabic", sans-serif;
+}
+.todo > div > div ul {
+  height: 400px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 15px;
+  position: relative;
+}
+.todo > div > div ul .empty-list {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  margin: auto;
+  height: max-content;
+  text-align: center;
+  font-family: "Noto Kufi Arabic", sans-serif;
+}
+.todo > div > div ul li {
+  position: relative;
+  margin-bottom: 10px;
+}
+.todo > div > div ul li input {
+  width: 100%;
+  border-radius: 0;
+  border: 1px solid #EFEFEF;
+  font-size: 16px;
+  padding: 8px 10px;
+  font-family: inherit;
+}
+
+.todo.todo--normal {
+  width: 50%;
+}
+.todo.todo--normal > div {
+  padding-left: 20px;
+}
+
+.todo.todo--timed {
+  width: 50%;
+}
+.todo.todo--timed > div {
+  padding-right: 20px;
+}
+
+.todo.todo--images {
+  width: 100%;
+}
+
+.todo-bottom {
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background-color: #EFEFEF;
+}
+.todo-bottom > button {
+  font-size: 16px;
+  border: none;
+  padding: 5px 14px;
+  display: flex;
+  align-items: center;
+}
+.todo-bottom > button i {
+  margin-left: 5px;
+}
+
+.clear-all {
+  display: none !important;
+  order: 1;
+  background-color: #D32929;
+  color: white;
+  margin-right: 10px;
+}
+
+.clear-all--show {
+  display: flex !important;
+}
+
+.add-new-task {
+  background-color: #38B9D1;
+  color: white;
+}
+
+.add-new-task {
+  background-color: #38B9D1;
+  color: white;
+}
+
+.buttons-holder {
+  display: flex;
+  justify-content: center;
+  padding: 10px 0;
+}
+.buttons-holder button {
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  padding: 0 14px;
+  font-size: 16px;
+  border: none;
+  color: white;
+}
+.buttons-holder button i {
+  margin-left: 5px;
+}
+.buttons-holder button:not(:last-child) {
+  margin-right: 10px;
+}
+.buttons-holder > :first-child {
+  order: 3;
+  background-color: #D32929;
+}
+.buttons-holder > :nth-child(2) {
+  order: 2;
+  background-color: #23AA70;
+}
+.buttons-holder > :last-child {
+  order: 1;
+  background-color: #454561;
+}
+
+li:not(:last-child) {
+  border-bottom: 1px solid #EFEFEF;
+}
+
+/*# sourceMappingURL=style.css.map */
